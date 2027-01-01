@@ -16,7 +16,7 @@ futures = "0.3"
 backtrace = { version = "0.3", optional = true }
 cfg-if = "1.0"
 dunce = "1.0"
-rpassword = { version = "7.0.0", optional = true }
+rpassword = { version = "8.0.0", optional = true }
 sodoken = { version = "0.1.0", optional = true }
 schemars = { workspace = true, optional = true }
 
